@@ -1,0 +1,21 @@
+#:schema https://raw.githubusercontent.com/jackTabsCode/asphalt/refs/heads/main/schema.json
+# Asphalt 2.x project file. Copy to the game's repo as asphalt.toml and fill in the creator.
+# The API key is NEVER written here: pass it with ASPHALT_API_KEY (see Tools/README.md).
+
+[creator]
+type = "user"   # or "group"
+id = 0          # your Roblox user id (or the group id)
+
+[codegen]
+style = "nested"          # Luau has no template literal types, so nested reads better than flat
+strip_extensions = true
+
+# Every file under assets/ is uploaded; ids land in asphalt.lock.toml (commit it)
+# and Asphalt writes a generated Luau module into output_path.
+[inputs.assets]
+path = "assets/**/*"
+output_path = "src/Shared"
+
+# Assets already on Roblox that should appear in the generated module too:
+# [inputs.assets.web]
+# "sounds/click.ogg" = { id = 123456789 }

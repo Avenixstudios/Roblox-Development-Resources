@@ -1,0 +1,21 @@
+# Third-party Luau packages for the shared simulator library.
+# Versions are pinned exactly by wally.lock (committed). Run `wally install` to fetch them into
+# Packages/ and ServerPackages/ (both gitignored: we never commit other people's code here).
+
+[package]
+name = "avenixstudios/sim-library"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+private = true
+
+[dependencies]
+Signal = "sleitnick/signal@2.0.3"       # MIT - events
+Trove = "sleitnick/trove@1.8.0"         # MIT - cleanup of connections/instances
+Component = "sleitnick/component@2.4.10" # MIT - CollectionService-tag components
+Cmdr = "evaera/cmdr@1.13.1"             # MIT - dev/admin command console
+Iris = "sirmallard/iris@2.5.1"          # MIT - immediate-mode debug/tuning UI
+ForgeVFX = "zilibobi/forge-vfx@3.4.0"   # VFX Forge Developer License 2.0 - see VFX/README.md
+
+[server-dependencies]
+ProfileStore = "lm-loleris/profilestore@1.0.3" # Apache-2.0 - session-locked player data

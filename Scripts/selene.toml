@@ -1,0 +1,4 @@
+std = "roblox"
+
+[config]
+# Packages/ServerPackages/vendor are third-party code; lint only our own src/.

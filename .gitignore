@@ -1,0 +1,52 @@
+# Wally installs (third-party code is pinned in wally.lock, never committed)
+Packages/
+ServerPackages/
+DevPackages/
+# Replica (no Wally package): fetched at a pinned commit by Tools/get-replica.ps1
+Scripts/vendor/
+
+# Rojo / luau-lsp generated
+sourcemap.json
+*.rbxl.lock
+*.rbxlx.lock
+
+# Built places and models (build them locally; commit source instead)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Asphalt debug output
+.asphalt-debug/
+
+# Secrets: Open Cloud API keys, tokens, credential files
+.env
+.env.*
+*.key
+asphalt.key
+secrets*.json
+credentials*.json
+
+# Local AI model weights (kept outside the repo)
+*.gguf
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Downloads, archives and programs
+*.zip
+*.7z
+*.exe
+*.dll
+
+# Blender files
+*.blend
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+*.blend1

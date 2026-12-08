@@ -1,0 +1,30 @@
+{
+  "name": "SimLibrary",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "Packages": { "$path": "Packages" },
+      "Shared": { "$path": "src/Shared" },
+      "ReplicaClient": { "$path": "vendor/Replica/ReplicatedStorage/ReplicaClient.luau" },
+      "ReplicaShared": { "$path": "vendor/Replica/ReplicatedStorage/ReplicaShared" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "ServerPackages": { "$path": "ServerPackages" },
+      "Server": { "$path": "src/Server" },
+      "ReplicaServer": { "$path": "vendor/Replica/ServerScriptService/ReplicaServer.luau" }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "Client": { "$path": "src/Client" }
+      }
+    }
+  }
+}
